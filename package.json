@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-growth",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Growth & Survival Lab screen, target curve charts, and survival analytics plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",

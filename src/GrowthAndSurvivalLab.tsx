@@ -45,7 +45,7 @@ import {
 } from '@askkim/pedigree-host/domain/models/weightInput';
 import { foldSearchText } from '@askkim/pedigree-host/domain/inputSanitization';
 import { buildLitterGrowthRace } from './litterGrowthRace';
-import type { Animal, BreedingRecord, CareLog, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
+import type { CareLog, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
 type ActiveSpeciesData = { speciesProfile: SpeciesProfile; animals: Animal[]; breedings: BreedingRecord[]; careLogs: CareLog[]; };
 import { useAsyncSubmitLock } from '@askkim/offline-pwa-engine/react/useAsyncSubmitLock';
 import { useSpeciesReset } from './useSpeciesReset';
