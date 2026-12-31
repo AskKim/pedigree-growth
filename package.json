@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-growth",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Growth & Survival Lab screen, target curve charts, and survival analytics plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -29,6 +29,14 @@
     "./growthAnalytics": {
       "types": "./src/growthAnalytics.ts",
       "import": "./src/growthAnalytics.ts"
+    },
+    "./GrowthAndSurvivalScreen": {
+      "types": "./src/GrowthAndSurvivalScreen.tsx",
+      "import": "./src/GrowthAndSurvivalScreen.tsx"
+    },
+    "./GrowthAndSurvivalLab": {
+      "types": "./src/GrowthAndSurvivalLab.tsx",
+      "import": "./src/GrowthAndSurvivalLab.tsx"
     }
   },
   "files": [
