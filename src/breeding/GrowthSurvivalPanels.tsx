@@ -33,7 +33,7 @@ type GrowthSeries = ReturnType<
   typeof import('../growthAnalytics').buildComparativeGrowthChartModel
 >['series'][number] & { color: string };
 
-type WeightUnit = ReturnType<typeof import('../../domain/models').resolveSpeciesWeightUnit>;
+type WeightUnit = ReturnType<typeof import('@askkim/pedigree-host/domain/models').resolveSpeciesWeightUnit>;
 
 /**
  * The species' own unit from a rate-of-gain sentence: `"+0.98 oz/d (+27.8 g/d)"` gives
@@ -322,7 +322,7 @@ export function SurvivalParentPerformancePanel({
   setExpandedParentKey: (key: string) => void;
   roleLabel: string;
   unit: WeightUnit;
-  onOpenBreedingOutcome?: (record: import('../../domain/models').BreedingRecord) => void;
+  onOpenBreedingOutcome?: (record: import('@askkim/pedigree-host/domain/models').BreedingRecord) => void;
 }) {
   return (
   <div className="space-y-3">
